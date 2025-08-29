@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Listing</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8f8f8;
+    }
+
+    header {
+      background-color: #4CAF50;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    main {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 20px;
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .product {
+      display: flex;
+      justify-content: space-between;
+      padding: 12px 0;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .product:last-child {
+      border-bottom: none;
+    }
+
+    .name {
+      font-weight: bold;
+    }
+
+    .price {
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Product Listing</h1>
+  </header>
+
+  <main>
+    <h2>Available Products</h2>
+
+    <div class="product">
+      <div class="name">Alewar Madara</div>
+      <div class="price">₦500 per pack</div>
+    </div>
+
+    <div class="product">
+      <div class="name">Yar Gulisuwa</div>
+      <div class="price">₦100 per pack</div>
+    </div>
+
+    <div class="product">
+      <div class="name">Shadda</div>
+      <div class="price">₦4000 per yard</div>
+    </div>
+
+    <div class="product">
+      <div class="name">Atampa</div>
+      <div class="price">₦2000 per turmi</div>
+    </div>
+  </main>
+</body>
+</html>
